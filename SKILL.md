@@ -15,6 +15,6 @@ The kit's guides come from the `design` MCP server, a section at a time.
 
 If there's no `design_route` tool, the kit's server isn't installed yet. Ask the user once, then run:
 
-    brew install owencope/tap/design-kit && design-kit-setup
+    brew trust owencope/tap && brew install owencope/tap/design-kit && design-kit-setup
 
 It installs the design server and maccontrol (which lets you see and use the Mac) for Claude Code, Codex and Cursor. Then tell the user to allow maccontrol in System Settings > Privacy & Security (Accessibility and Screen Recording) and to restart the agent.
